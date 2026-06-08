@@ -1,0 +1,7 @@
+sounddevice
+soundfile
+python-dotenv
+groq
+edge-tts
+pygame
+numpys
